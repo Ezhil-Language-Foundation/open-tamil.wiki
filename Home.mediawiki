@@ -1,2 +1,3 @@
 Welcome to the open-tamil wiki!
-1. [[Solthiruthi wiki]]
+==Sections==
+# [[Solthiruthi wiki]] - contains research articles related to Solthiruthi spell checker for Tamil

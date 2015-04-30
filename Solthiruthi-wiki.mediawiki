@@ -1,5 +1,15 @@
-==Useful papers==
+Useful papers
+Following sections list useful articles.
+===Techniques===
+# "Techniques for automatically correcting words in text," K Kukich - ACM Computing Surveys (CSUR), 1992
+# " PHONIX: The Algorithm (1990) "
 # "An Evaluation of Phonetic Spell Checkers" by Victoria J. Hodge , Jim Austin , Yo Dd , Yo Dd <ref>http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.22.120</ref>(2001)
-# <ref></ref>
+==Indian Languages==
+# **Marathi** "Part of Speech Tagging of Marathi Text Using Trigram Method,"
+Jyoti Singh, Nisheeth Joshi, Iti Mathur <ref>http://arxiv.org/abs/1307.4299</ref>
+# **Malayalam** "Development of a POS Tagger for Malayalam - An Experience" by M. Manju, Soumya, Idicula <ref>http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=5328920</ref>
+# 
+==Search Results==
+# Google Scholar <ref>https://scholar.google.com/scholar?q=tamil+spell+checker</ref>
 ==References==
 <references/>

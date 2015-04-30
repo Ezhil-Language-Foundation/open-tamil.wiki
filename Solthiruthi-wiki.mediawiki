@@ -1,4 +1,4 @@
-Useful papers
+==Useful papers==
 Following sections list useful articles.
 ===Techniques===
 # "Techniques for automatically correcting words in text," K Kukich - ACM Computing Surveys (CSUR), 1992

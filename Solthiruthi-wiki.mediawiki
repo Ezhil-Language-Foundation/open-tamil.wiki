@@ -1,0 +1,5 @@
+==Useful papers==
+# "An Evaluation of Phonetic Spell Checkers" by Victoria J. Hodge , Jim Austin , Yo Dd , Yo Dd <ref>http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.22.120</ref>(2001)
+# <ref></ref>
+==References==
+<references/>

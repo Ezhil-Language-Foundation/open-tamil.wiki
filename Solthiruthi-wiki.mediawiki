@@ -5,8 +5,10 @@ Following sections list useful articles.
 # " PHONIX: The Algorithm (1990) "
 # "An Evaluation of Phonetic Spell Checkers" by Victoria J. Hodge , Jim Austin , Yo Dd , Yo Dd <ref>http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.22.120</ref>(2001)
 ==Indian and South Asian Languages==
+===Tamil===
 # ''Tamil'' " Tamil Spell Checker," T. Dhanabalan, R. Parthasarathi, T.V. Geetha - Sixth Tamil Internet 2003 …, 2003 - infitt.org <ref>http://www.infitt.org/drupal7a/TI%20conference%20papers/TI%202003/04_dhanab.pdf</ref>
 # ''Tamil'' "Morpheme based Language Model for Tamil Part-of-Speech Tagging," S.L. Pandian, T.V. Geetha, <ref>http://www.scielo.org.mx/pdf/poli/n38/n38a3</ref>
+===Indian and South Asian Languages other than Tamil===
 # ''Marathi'' "Part of Speech Tagging of Marathi Text Using Trigram Method,"
 Jyoti Singh, Nisheeth Joshi, Iti Mathur <ref>http://arxiv.org/abs/1307.4299</ref>
 # ''Malayalam'' "Development of a POS Tagger for Malayalam - An Experience" by M. Manju, Soumya, S . M. Idicula <ref>http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=5328920</ref>

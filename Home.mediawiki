@@ -1,3 +1,2 @@
-Welcome to the open-tamil wiki!
-==Sections==
+==தமிழ் திட்டங்கள்==
 # [[Solthiruthi wiki]] - contains research articles related to Solthiruthi spell checker for Tamil

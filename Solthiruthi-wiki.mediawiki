@@ -1,3 +1,5 @@
+==Books==
+By Christopher D. Manning, Prabhakar Raghavan & Hinrich Schütze, "Information Retrieval," <ref>https://nlp.stanford.edu/IR-book/html/htmledition/irbook.html</ref>
 ==Useful papers==
 Following sections list useful articles.
 ===Techniques===

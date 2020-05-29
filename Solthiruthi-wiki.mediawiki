@@ -6,11 +6,18 @@ Following sections list useful articles.
 # "An Evaluation of Phonetic Spell Checkers" by Victoria J. Hodge , Jim Austin , Yo Dd , Yo Dd <ref>http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.22.120</ref>(2001)
 ==Indian and South Asian Languages==
 ===Bangla===
-# Sengupta and B.B. Chaudhuri (1996), “Morphological processing of Indian languages for lexical interaction with application to spelling error correction” Sadhana, Vol. 21, Part. 3, pp. 363-380. [https://www.ias.ac.in/article/fulltext/sadh/021/03/0363-0380]
+# Sengupta and B.B. Chaudhuri (1996), “Morphological processing of Indian languages for lexical interaction with application to spelling error correction” Sadhana, Vol. 21, Part. 3, pp. 363-380. <ref>https://www.ias.ac.in/article/fulltext/sadh/021/03/0363-0380</ref>
 
 ===Tamil===
 # ''Tamil'' " Tamil Spell Checker," T. Dhanabalan, R. Parthasarathi, T.V. Geetha - Sixth Tamil Internet 2003 …, 2003 - infitt.org <ref>http://www.infitt.org/drupal7a/TI%20conference%20papers/TI%202003/04_dhanab.pdf</ref>
 # ''Tamil'' "Morpheme based Language Model for Tamil Part-of-Speech Tagging," S.L. Pandian, T.V. Geetha, <ref>http://www.scielo.org.mx/pdf/poli/n38/n38a3</ref>
+# ''Open-Tamil'' "Algorithms for certain classes of Tamil Spelling correction," Muthiah Annamalai, T. Shrinivasan <ref>https://arxiv.org/abs/1909.10063</ref> (2019)
+# ''Tamil'' "DDSpell - A Data Driven Spell Checker and Suggestion Generator for the Tamil Language," Keerthana Uthayamoorthy ; Kirshika Kanthasamy ; Thavarasa Senthaalan ; Kengatharaiyer Sarveswaran, Gihan Dias. (Univ. of Moratuwa) <ref>https://ieeexplore.ieee.org/abstract/document/9023698</ref>
+#  S. Jananie and K. Sarveswaran, "Contextual spell checking for Tamil language", 14th Tamil internet conference, 2015. <ref></ref>
+# R. Sakuntharaj and S. Mahesan, "A novel hybrid approach to detect and correct spelling in Tamil text", IEEE International Conference on Information and Automation for Sustainability, pp. 1-6, 2016.<ref>https://ieeexplore.ieee.org/document/7946522</ref>
+# H. Dulip, S. Lushanthan and W. Ruvan, "Morphological analyzer and generator for Tamil language", 14th International Conference on Advances in ICT for Emerging Regions, pp. 190-196, 2014. <ref>https://www.researchgate.net/profile/Lushanthan_Sivaneasharajah/publication/265971078_Morphological_Analyzer_and_Generator_for_Tamil_Language/links/567e5fdf08ae051f9ae5ca1d/Morphological-Analyzer-and-Generator-for-Tamil-Language.pdf</ref>
+# R. Sakuntharaj and S. Mahesan, "Use of a novel hash-table for speeding-up suggestions for misspelt Tamil words", IEEE International Conference on Industrial and Information Systems (ICIIS), pp. 1-5, 2017.<ref>https://ieeexplore.ieee.org/abstract/document/8300346/</ref>
+# Naavi (நாவி) <ref>http://dev.neechalkaran.com/p/naavi.html</ref>
 ===Indian and South Asian Languages other than Tamil===
 # ''Marathi'' "Part of Speech Tagging of Marathi Text Using Trigram Method,"
 Jyoti Singh, Nisheeth Joshi, Iti Mathur <ref>http://arxiv.org/abs/1307.4299</ref>

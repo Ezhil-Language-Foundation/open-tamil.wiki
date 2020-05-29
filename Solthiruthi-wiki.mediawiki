@@ -18,10 +18,22 @@ Following sections list useful articles.
 # H. Dulip, S. Lushanthan and W. Ruvan, "Morphological analyzer and generator for Tamil language", 14th International Conference on Advances in ICT for Emerging Regions, pp. 190-196, 2014. <ref>https://www.researchgate.net/profile/Lushanthan_Sivaneasharajah/publication/265971078_Morphological_Analyzer_and_Generator_for_Tamil_Language/links/567e5fdf08ae051f9ae5ca1d/Morphological-Analyzer-and-Generator-for-Tamil-Language.pdf</ref>
 # R. Sakuntharaj and S. Mahesan, "Use of a novel hash-table for speeding-up suggestions for misspelt Tamil words", IEEE International Conference on Industrial and Information Systems (ICIIS), pp. 1-5, 2017.<ref>https://ieeexplore.ieee.org/abstract/document/8300346/</ref>
 # Naavi (நாவி) <ref>http://dev.neechalkaran.com/p/naavi.html</ref>
+
+===Tamil Stemmers===
+# "A rule based iterative affix stripping stemming algorithm for Tamil,"D. Rajalingam - Twelfth International Tamil Internet Conference, (2013). <ref>http://infitt.org/home/TI%20conference%20papers/ti2013/Pages%20from%20INFIT%202013%20V7-5.pdf</ref>
+# "Stemmers for Tamil language: performance analysis," M Thangarasu, R Manavalan, (2013)<ref>https://arxiv.org/pdf/1310.0754</ref>
+# "A literature review: stemming algorithms for Indian languages," -ibid-,(2013) <ref>https://arxiv.org/pdf/1308.5423</ref>
+
 ===Indian and South Asian Languages other than Tamil===
 # ''Marathi'' "Part of Speech Tagging of Marathi Text Using Trigram Method,"
 Jyoti Singh, Nisheeth Joshi, Iti Mathur <ref>http://arxiv.org/abs/1307.4299</ref>
-# ''Malayalam'' "Development of a POS Tagger for Malayalam - An Experience" by M. Manju, Soumya, S . M. Idicula <ref>http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=5328920</ref>
+
+===Malayalam===
+# ''Malayalam'' "Development of a POS Tagger for Malayalam - An Experience" by M. Manju, Soumya, S . M. Idicula 
+<ref>http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=5328920</ref>
+# ''Malayalam'' Finite State Transducer based Morphology analysis for Malayalam Language
+S Thottingal - Proceedings of the 2nd Workshop on Technologies for …, 2019 <ref>https://www.aclweb.org/anthology/W19-6801.pdf</ref>
+
 # ''Hindi'' " Hindi POS tagger using naive stemming: harnessing morphological information without extensive Linguistic knowledge," <ref>http://www.cse.iitb.ac.in/~pb/papers/icon08-hindi-pos-tagger.pdf</ref>
 # ''Sinhala'' "An Open-Source Data Driven Spell Checker for Sinhala,"
 Ruwan Asanka Wasala, Ruwan Weerasinghe, Randil Pushpananda, Chamila Liyanage, Eranga Jayalatharachchi

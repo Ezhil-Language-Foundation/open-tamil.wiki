@@ -6,11 +6,8 @@ Following sections list useful articles.
 # "Techniques for automatically correcting words in text," K Kukich - ACM Computing Surveys (CSUR), 1992
 # " PHONIX: The Algorithm (1990) "
 # "An Evaluation of Phonetic Spell Checkers" by Victoria J. Hodge , Jim Austin , Yo Dd , Yo Dd <ref>http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.22.120</ref>(2001)
-==Indian and South Asian Languages==
-===Bangla===
-# Sengupta and B.B. Chaudhuri (1996), “Morphological processing of Indian languages for lexical interaction with application to spelling error correction” Sadhana, Vol. 21, Part. 3, pp. 363-380. <ref>https://www.ias.ac.in/article/fulltext/sadh/021/03/0363-0380</ref>
 
-===Tamil===
+==Tamil Spell Checkers==
 # ''Tamil'' " Tamil Spell Checker," T. Dhanabalan, R. Parthasarathi, T.V. Geetha - Sixth Tamil Internet 2003 …, 2003 - infitt.org <ref>http://www.infitt.org/drupal7a/TI%20conference%20papers/TI%202003/04_dhanab.pdf</ref>
 # ''Tamil'' "Morpheme based Language Model for Tamil Part-of-Speech Tagging," S.L. Pandian, T.V. Geetha, <ref>http://www.scielo.org.mx/pdf/poli/n38/n38a3</ref>
 # ''Open-Tamil'' "Algorithms for certain classes of Tamil Spelling correction," Muthiah Annamalai, T. Shrinivasan <ref>https://arxiv.org/abs/1909.10063</ref> (2019)
@@ -22,12 +19,17 @@ Following sections list useful articles.
 # R. Sakuntharaj and S. Mahesan, "Use of a novel hash-table for speeding-up suggestions for misspelt Tamil words", IEEE International Conference on Industrial and Information Systems (ICIIS), pp. 1-5, 2017.<ref>https://ieeexplore.ieee.org/abstract/document/8300346/</ref>
 # Naavi (நாவி) <ref>http://dev.neechalkaran.com/p/naavi.html</ref>
 
-===Tamil Stemmers===
+==Tamil Stemmers==
 # "A rule based iterative affix stripping stemming algorithm for Tamil,"D. Rajalingam - Twelfth International Tamil Internet Conference, (2013). <ref>http://infitt.org/home/TI%20conference%20papers/ti2013/Pages%20from%20INFIT%202013%20V7-5.pdf</ref>
 # "Stemmers for Tamil language: performance analysis," M Thangarasu, R Manavalan, (2013)<ref>https://arxiv.org/pdf/1310.0754</ref>
 # "A literature review: stemming algorithms for Indian languages," -ibid-,(2013) <ref>https://arxiv.org/pdf/1308.5423</ref>
 
-===Indian and South Asian Languages other than Tamil===
+==Indian and South Asian Languages other than Tamil==
+
+===Bangla===
+# Sengupta and B.B. Chaudhuri (1996), “Morphological processing of Indian languages for lexical interaction with application to spelling error correction” Sadhana, Vol. 21, Part. 3, pp. 363-380. <ref>https://www.ias.ac.in/article/fulltext/sadh/021/03/0363-0380</ref>
+
+===Marathi===
 # ''Marathi'' "Part of Speech Tagging of Marathi Text Using Trigram Method,"
 Jyoti Singh, Nisheeth Joshi, Iti Mathur <ref>http://arxiv.org/abs/1307.4299</ref>
 
@@ -37,7 +39,10 @@ Jyoti Singh, Nisheeth Joshi, Iti Mathur <ref>http://arxiv.org/abs/1307.4299</ref
 # ''Malayalam'' Finite State Transducer based Morphology analysis for Malayalam Language
 S Thottingal - Proceedings of the 2nd Workshop on Technologies for …, 2019 <ref>https://www.aclweb.org/anthology/W19-6801.pdf</ref>
 
+===Hindi===
 # ''Hindi'' " Hindi POS tagger using naive stemming: harnessing morphological information without extensive Linguistic knowledge," <ref>http://www.cse.iitb.ac.in/~pb/papers/icon08-hindi-pos-tagger.pdf</ref>
+
+===Sinhala===
 # ''Sinhala'' "An Open-Source Data Driven Spell Checker for Sinhala,"
 Ruwan Asanka Wasala, Ruwan Weerasinghe, Randil Pushpananda, Chamila Liyanage, Eranga Jayalatharachchi
 <ref>http://journal.icter.org/index.php/ICTer/article/viewFile/72/14</ref>
